@@ -1,0 +1,53 @@
+{
+  "name": "strato-space-plugins",
+  "plugins": [
+    {
+      "name": "oh-my-zcode",
+      "source": {
+        "source": "github",
+        "repo": "iqdoctor/oh-my-zcode"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "skalar-adler",
+      "source": {
+        "source": "github",
+        "repo": "iqdoctor/skalar-adler"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "greek-scholastic",
+      "source": {
+        "source": "github",
+        "repo": "strato-space/greek-scholastic"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "logika",
+      "source": {
+        "source": "github",
+        "repo": "iqdoctor/logika"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "oraculo-manual",
+      "source": {
+        "source": "github",
+        "repo": "iqdoctor/oraculo-manual"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "codex-session-scout",
+      "source": {
+        "source": "github",
+        "repo": "strato-space/codex-session-scout"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

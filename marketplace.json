@@ -1,0 +1,65 @@
+{
+  "name": "strato-space-plugins",
+  "plugins": [
+    {
+      "name": "oh-my-zcode",
+      "source": {
+        "source": "github",
+        "repo": "iqdoctor/oh-my-zcode"
+      },
+      "description": "Ported oh-my-codex role agents (incl. architect/critic/logic quality-gate trio) and workflow skills for ZCode. Markdown-only, GLM default.",
+      "displayName": "oh-my-zcode",
+      "category": "developer-tools"
+    },
+    {
+      "name": "skalar-adler",
+      "source": {
+        "source": "github",
+        "repo": "iqdoctor/skalar-adler"
+      },
+      "description": "SKALAR x Adler skill family: analysis lenses for literature, university and school subjects.",
+      "displayName": "skalar-adler",
+      "category": "developer-tools"
+    },
+    {
+      "name": "greek-scholastic",
+      "source": {
+        "source": "github",
+        "repo": "strato-space/greek-scholastic"
+      },
+      "description": "Ontology-first critique skill (definitions -> ontology -> logic -> modality); category mistakes, hidden assumptions, minimal repair.",
+      "displayName": "greek-scholastic",
+      "category": "developer-tools"
+    },
+    {
+      "name": "logika",
+      "source": {
+        "source": "github",
+        "repo": "iqdoctor/logika"
+      },
+      "description": "Classical formal logic from G. Chelpanov's textbook: concepts, judgments, syllogisms, induction, fallacies, laws of thought.",
+      "displayName": "logika",
+      "category": "developer-tools"
+    },
+    {
+      "name": "oraculo-manual",
+      "source": {
+        "source": "github",
+        "repo": "iqdoctor/oraculo-manual"
+      },
+      "description": "The exact English maxims of Baltasar Gracian's Art of Worldly Wisdom (1647): by number, title or theme.",
+      "displayName": "oraculo-manual",
+      "category": "developer-tools"
+    },
+    {
+      "name": "codex-session-scout",
+      "source": {
+        "source": "github",
+        "repo": "strato-space/codex-session-scout"
+      },
+      "description": "Codex session history inspection, live activity, recovery and session handoff skills.",
+      "displayName": "codex-session-scout",
+      "category": "developer-tools"
+    }
+  ]
+}
