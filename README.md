@@ -21,10 +21,20 @@ All skills load namespaced as `<plugin>:<skill>` — no cross-plugin name collis
 
 **Claude Code**: `/plugin marketplace add strato-space/plugins` (reads `.claude-plugin/marketplace.json`), then `/plugin install <name>`.
 
-**Codex CLI**: the marketplace manifest lives at `.agents/plugins/marketplace.json`. Codex marketplace support for remote `github` sources follows the oh-my-codex manifest shape; if your Codex build only accepts local paths, `git clone` the plugin repos and register them as local marketplaces instead.
+**Codex CLI**: `codex plugin marketplace add strato-space/plugins` (manifest at `.agents/plugins/marketplace.json`).
+
+## Updating
+
+- **Composition change** (add/remove a plugin): edit `.claude-plugin/marketplace.json` (keep the ZCode/Codex manifests in sync), commit & push, then refresh each host:
+  - ZCode: marketplace refresh in the Plugin Marketplace UI (local clone at `~/tools/plugins`; `git pull` there first).
+  - Claude Code: `claude plugin marketplace update strato-space-plugins`.
+  - Codex CLI: `codex plugin marketplace upgrade`.
+- **Plugin content**: plugins are pulled from their `github` sources by the refresh above; the ZCode loader applies new versions on next session start (reinstall the plugin if a skill/agent doesn't reappear — see openai/codex#22078).
+- **Channel policy**: install skills/plugins via this marketplace only; do not also install the same skill through `npx skills` (`~/.agents/skills`) — that creates two diverging copies. Bare-name `$`-references keep working: plugin skills resolve under their bare names too.
 
 ## Notes
 
 - Plugin manifests live in each referenced repository (`.zcode-plugin/`, `.claude-plugin/`, `.codex-plugin/`); this repo only aggregates them by GitHub source.
-- `iqdoctor/rpa-skills` is **its own** skills marketplace (Claude/Codex formats) and is deliberately not nested here — add it separately if needed.
+- `iqdoctor/rpa-skills` is **its own** skills marketplace (Claude/Codex formats) and is deliberately not nested here — add it separately if needed. Note: it bundles a Logika skill, which would duplicate the `logika` plugin listed here; as of 2026-12-26 it is intentionally left unregistered.
+- `logika` points at [iqdoctor/logika](https://github.com/iqdoctor/logika), a fork of [EvilFreelancer/logika](https://github.com/EvilFreelancer/logika) — intentional while the PR to upstream is unmerged; switch the entry to upstream only after the PR lands.
 - Private repositories are not listed: marketplace entries must resolve publicly.

@@ -1,5 +1,9 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "strato-space-plugins",
+  "owner": {
+    "name": "strato-space"
+  },
   "plugins": [
     {
       "name": "oh-my-zcode",
