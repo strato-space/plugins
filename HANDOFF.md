@@ -13,8 +13,12 @@ Session scope: ТОЛЬКО плагины — установка с марке�
 
 1. **P1 (named roles) ✅**: лоадер **поддерживает `agents/` из плагина** — все 30 агентов oh-my-zcode доступны и namespaced (`oh-my-zcode:architect`), и bare (`architect`), проверено в свежей сессии. Cp-fallback НЕ нужен (`~/.zcode/agents/` не существует).
 2. **P2 (дубли) ✅**: 7 bare-дублей удалены из `~/.agents/skills` по подтверждению пользователя: greek-scholastic, codex-session-scout, close-session, new-omx-lane, recover-sessions-after-restart, resume-stalled-sessions, oraculo-manual. Остались только 6 уникальных: cua-driver, find-skills, orca-cli, orca-computer-use, orchestration, reverse-engineer-anything. Lockfile `~/.agents/.skill-lock.json` вычищен от мёртвых записей (остался find-skills).
-3. **P3 (три хоста) ✅**: Codex CLI — `codex plugin marketplace add strato-space/plugins` (id `strato-space-plugins`). Claude Code — `claude plugin marketplace add /Users/vp/tools/plugins` — сработал **после фикса** `.claude-plugin/marketplace.json`: Claude Code требует `$schema` + объект `owner` (добавлены). Плагины в Claude пока НЕ установлены (только регистрация маркетплейса).
-4. **P4 (процесс обновления) ✅**: задокументирован в README секцией **Updating** (composition → правка манифестов + push + refresh хостов; контент плагинов — тянется из github-источников; channel policy).
+3. **P3 (три хоста) ✅ полный цикл**: маркетплейс зарегистрирован и **все 6 плагинов установлены и enabled на всех трёх хостах** — ZCode (6/6), Claude Code (6/6, `claude plugin install <name>@strato-space-plugins`), Codex CLI (6/6, `codex plugin add <name>@strato-space-plugins`). Попутные фиксы:
+   - `.claude-plugin/marketplace.json`: добавлены `$schema` + обязательный объект `owner` (Claude без него отвергает манифест).
+   - `.agents/plugins/marketplace.json`: `github`-шорткат → `url`-источники. В codex 0.181 **нет** source-типа `github` (только local/url/git-subdir/npm) — он молча скипается, и маркетплейс выглядит пустым. Коварство: `codex plugin add` ре-синхронизирует снапшот с origin перед резолвом, так что правки снапшота локально стираются — чинить надо в репо и пушить.
+   - Claude клонирует `github`-источники по SSH → при отсутствии SSH-ключей нужен явный `https://...git` url (сделано; SSH к GitHub у пользователя не настроен — отдельная тема, если понадобится).
+   - Нюанс: oh-my-zcode в codex-листинге показывает версию «local» (в его манифесте нет поля version) — косметика, можно добавить version в iqdoctor/oh-my-zcode.
+4. **P4 (процесс обновления) ✅**: задокументирован в README секцией **Updating** (composition → правка манифестов + push + refresh хостов; контент плагинов — тянется из github-источников; channel policy) + заметка о различии source-форматов по хостам.
 
 ## Канальная политика (решение пользователя: «полностью на маркетплейс»)
 
@@ -32,6 +36,6 @@ Session scope: ТОЛЬКО плагины — установка с марке�
 ## Открытое / следующим шагом
 
 - Рестарт ZCode → проверить листинг скиллов/агентов (bare-имена должны резолвиться на плагинные копии).
-- Опционально: установить плагины в Claude Code — `claude plugin install <name>@strato-space-plugins`.
 - Перенос 6 уникальных bare-скиллов в маркетплейс (когда понадобится).
-- Незакоммиченные изменения в ~/tools/plugins: owner-фикс `.claude-plugin/marketplace.json` + README (Updating, Codex-команда, rpa-skills/logika-note) — закоммитить и запушить.
+- Косметика: добавить поле `version` в манифест iqdoctor/oh-my-zcode (codex показывает «local»).
+- Опционально: настроить SSH-ключ к GitHub, если Claude понадобятся `github`-шорткат источники (сейчас всё на https url — работает).

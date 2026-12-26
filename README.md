@@ -35,6 +35,7 @@ All skills load namespaced as `<plugin>:<skill>` — no cross-plugin name collis
 ## Notes
 
 - Plugin manifests live in each referenced repository (`.zcode-plugin/`, `.claude-plugin/`, `.codex-plugin/`); this repo only aggregates them by GitHub source.
+- **Source formats differ per host**: Codex (verified on 0.181.0-alpha.22) and Claude Code resolve only explicit `{"source": "url", "url": "https://github.com/<owner>/<repo>.git"}` entries — Codex silently skips `github`-shorthand sources, and Claude clones `github` sources over SSH (fails without SSH keys). The root `marketplace.json` keeps `github` shorthand for ZCode, which handles it fine.
 - `iqdoctor/rpa-skills` is **its own** skills marketplace (Claude/Codex formats) and is deliberately not nested here — add it separately if needed. Note: it bundles a Logika skill, which would duplicate the `logika` plugin listed here; as of 2026-12-26 it is intentionally left unregistered.
 - `logika` points at [iqdoctor/logika](https://github.com/iqdoctor/logika), a fork of [EvilFreelancer/logika](https://github.com/EvilFreelancer/logika) — intentional while the PR to upstream is unmerged; switch the entry to upstream only after the PR lands.
 - Private repositories are not listed: marketplace entries must resolve publicly.
