@@ -2,14 +2,6 @@
   "name": "strato-space-plugins",
   "plugins": [
     {
-      "name": "oh-my-zcode",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/iqdoctor/oh-my-zcode.git"
-      },
-      "category": "Developer Tools"
-    },
-    {
       "name": "skalar-adler",
       "source": {
         "source": "url",
