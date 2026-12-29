@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "catalog-control",
+  "version": "0.1.1",
+  "description": "Inspect and deterministically build a Codex model catalog from versioned settings and instructions.",
+  "author": {
+    "name": "Strato Space"
+  },
+  "repository": "https://github.com/iqdoctor/codex-model-catalog-manager"
+}

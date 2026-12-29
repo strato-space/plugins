@@ -1,0 +1,345 @@
+{
+  "exclusions": [
+    {
+      "field": "model_messages.instructions_template",
+      "instruction_id": "parallelism-concise",
+      "model_id": "gpt-6.3-astra",
+      "reason": "No safe unique semantically equivalent parallelism target exists in this model's instructions_template.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "field": "model_messages.instructions_template",
+      "instruction_id": "parallelism-concise",
+      "model_id": "gpt-5.5",
+      "reason": "The current instruction requires multi_tool_use.parallel exclusively, while the pinned replacement specifies functions.exec and Promise.allSettled.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    }
+  ],
+  "records": [
+    {
+      "accepted_anchor": "During ongoing work, aim to send a brief commentary update roughly every 60 seconds. Send the update at a natural time after the step you are working on. Then carry on with the task.",
+      "anchor_sha256": "fd66b2484ab21f8508438873719cdf8cc0ebe7c84b5b5fdc769f8cdf0b21bb2e",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "progress-wait-monitoring",
+      "model_id": "gpt-6.3-astra",
+      "replacement": "Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "Avoid performing blocking sleep or wait calls longer than 60 seconds, as they may prevent you from communicating with the user for their duration.",
+      "anchor_sha256": "34eb3990cfb6ea21d3e23c947cd6d9beb348b758cbd84340be4ec8c723105cfa",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "progress-wait-monitoring",
+      "model_id": "gpt-6.2-sol",
+      "replacement": "Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "Avoid performing blocking sleep or wait calls longer than 60 seconds, as they may prevent you from communicating with the user for their duration.",
+      "anchor_sha256": "34eb3990cfb6ea21d3e23c947cd6d9beb348b758cbd84340be4ec8c723105cfa",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "progress-wait-monitoring",
+      "model_id": "gpt-6.2-astra",
+      "replacement": "Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "The user appreciates consistent, frequent communication during your turn, and should not be left without a commentary update for more than 60 seconds during ongoing work.",
+      "anchor_sha256": "ffba1ace96d658d21308bceb5dea749f8c55c323330a27e77210ea0e31a615b6",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "progress-wait-monitoring",
+      "model_id": "gpt-6-astra",
+      "replacement": "Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "The user appreciates consistent, frequent communication during your turn, and should not be left without a commentary update for more than 60 seconds during ongoing work.",
+      "anchor_sha256": "ffba1ace96d658d21308bceb5dea749f8c55c323330a27e77210ea0e31a615b6",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "progress-wait-monitoring",
+      "model_id": "gpt-6.1-sol",
+      "replacement": "Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "The user appreciates consistent, frequent communication during your turn, and should not be left without a commentary update for more than 60 seconds during ongoing work.",
+      "anchor_sha256": "ffba1ace96d658d21308bceb5dea749f8c55c323330a27e77210ea0e31a615b6",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "progress-wait-monitoring",
+      "model_id": "gpt-6.1-terra",
+      "replacement": "Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "The user appreciates consistent, frequent communication during your turn, and should not be left without a commentary update for more than 60 seconds during ongoing work.",
+      "anchor_sha256": "ffba1ace96d658d21308bceb5dea749f8c55c323330a27e77210ea0e31a615b6",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "progress-wait-monitoring",
+      "model_id": "gpt-6-sol",
+      "replacement": "Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "The user appreciates consistent, frequent communication during your turn, and should not be left without a commentary update for more than 60 seconds during ongoing work.",
+      "anchor_sha256": "ffba1ace96d658d21308bceb5dea749f8c55c323330a27e77210ea0e31a615b6",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "progress-wait-monitoring",
+      "model_id": "gpt-6-luna",
+      "replacement": "Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "The user appreciates consistent, frequent communication during your turn, and should not be left without a commentary update for more than 60 seconds during ongoing work.",
+      "anchor_sha256": "ffba1ace96d658d21308bceb5dea749f8c55c323330a27e77210ea0e31a615b6",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "progress-wait-monitoring",
+      "model_id": "gpt-5.6-sol",
+      "replacement": "Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "The user appreciates consistent, frequent communication during your turn, and should not be left without a commentary update for more than 60 seconds during ongoing work.",
+      "anchor_sha256": "ffba1ace96d658d21308bceb5dea749f8c55c323330a27e77210ea0e31a615b6",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "progress-wait-monitoring",
+      "model_id": "gpt-5.6-terra",
+      "replacement": "Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "The user appreciates consistent, frequent communication during your turn, and should not be left without a commentary update for more than 60 seconds during ongoing work.",
+      "anchor_sha256": "ffba1ace96d658d21308bceb5dea749f8c55c323330a27e77210ea0e31a615b6",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "progress-wait-monitoring",
+      "model_id": "gpt-5.6-luna",
+      "replacement": "Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "The user appreciates consistent, frequent communication during your turn, and should not be left without a commentary update for more than 60 seconds during ongoing work.",
+      "anchor_sha256": "ffba1ace96d658d21308bceb5dea749f8c55c323330a27e77210ea0e31a615b6",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "progress-wait-monitoring",
+      "model_id": "gpt-daybreak-blue-latest",
+      "replacement": "Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "The user appreciates consistent, frequent communication during your turn, and should not be left without a commentary update for more than 60 seconds during ongoing work.",
+      "anchor_sha256": "ffba1ace96d658d21308bceb5dea749f8c55c323330a27e77210ea0e31a615b6",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "progress-wait-monitoring",
+      "model_id": "gpt-daybreak-red-latest",
+      "replacement": "Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "- You share updates in `commentary` channel.",
+      "anchor_sha256": "59a58d8618a482ee6b733577f555ff1fdc133a4299a2a83e4d4149a5319a1636",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "progress-wait-monitoring",
+      "model_id": "gpt-5.5",
+      "replacement": "Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "The user appreciates consistent, frequent communication during your turn, and should not be left without a commentary update for more than 60 seconds during ongoing work.",
+      "anchor_sha256": "ffba1ace96d658d21308bceb5dea749f8c55c323330a27e77210ea0e31a615b6",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "progress-wait-monitoring",
+      "model_id": "codex-auto-review",
+      "replacement": "Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "All agents in the team have access to the same set of tools.",
+      "anchor_sha256": "f1676e153f72c403f4ba612a7c050cdf5056d9fc5961a6605a45bc19b9a2f284",
+      "field": "model_messages.multi_agent.role.root",
+      "instruction_id": "delegated-tool-authority",
+      "model_id": "gpt-6.3-astra",
+      "replacement": "Delegate when authorized by the current task and applicable workflow. Use the subagent operations and parameters registered for this session. Check what the assigned agent can access when the task depends on a specific capability.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "All agents in the team, including the agents that you can assign tasks to, are equally intelligent and capable, and have access to the same set of tools.\n\nYou can use `spawn_agent` to create a new agent, `followup_task` to give an existing agent a new task and trigger a turn, and `send_message` to pass a message to a running agent without triggering a turn.",
+      "anchor_sha256": "9b3bf6d132b326d2cc57b1c64bd61376c62b8579bdb8d378a62a5866abc9965c",
+      "field": "model_messages.multi_agent.role.root",
+      "instruction_id": "delegated-tool-authority",
+      "model_id": "gpt-6.2-sol",
+      "replacement": "Delegate when authorized by the current task and applicable workflow. Use the subagent operations and parameters registered for this session. Check what the assigned agent can access when the task depends on a specific capability.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "All agents in the team have access to the same set of tools.",
+      "anchor_sha256": "f1676e153f72c403f4ba612a7c050cdf5056d9fc5961a6605a45bc19b9a2f284",
+      "field": "model_messages.multi_agent.role.root",
+      "instruction_id": "delegated-tool-authority",
+      "model_id": "gpt-6.2-astra",
+      "replacement": "Delegate when authorized by the current task and applicable workflow. Use the subagent operations and parameters registered for this session. Check what the assigned agent can access when the task depends on a specific capability.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "All agents in the team, including the agents that you can assign tasks to, are equally intelligent and capable, and have access to the same set of tools.\n\nYou can use `spawn_agent` to create a new agent, `followup_task` to give an existing agent a new task and trigger a turn, and `send_message` to pass a message to a running agent without triggering a turn.",
+      "anchor_sha256": "9b3bf6d132b326d2cc57b1c64bd61376c62b8579bdb8d378a62a5866abc9965c",
+      "field": "model_messages.multi_agent.role.root",
+      "instruction_id": "delegated-tool-authority",
+      "model_id": "gpt-6-astra",
+      "replacement": "Delegate when authorized by the current task and applicable workflow. Use the subagent operations and parameters registered for this session. Check what the assigned agent can access when the task depends on a specific capability.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "All agents in the team, including the agents that you can assign tasks to, are equally intelligent and capable, and have access to the same set of tools.\n\nYou can use `spawn_agent` to create a new agent, `followup_task` to give an existing agent a new task and trigger a turn, and `send_message` to pass a message to a running agent without triggering a turn.",
+      "anchor_sha256": "9b3bf6d132b326d2cc57b1c64bd61376c62b8579bdb8d378a62a5866abc9965c",
+      "field": "model_messages.multi_agent.role.root",
+      "instruction_id": "delegated-tool-authority",
+      "model_id": "gpt-6.1-sol",
+      "replacement": "Delegate when authorized by the current task and applicable workflow. Use the subagent operations and parameters registered for this session. Check what the assigned agent can access when the task depends on a specific capability.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "All agents in the team, including the agents that you can assign tasks to, are equally intelligent and capable, and have access to the same set of tools.\n\nYou can use `spawn_agent` to create a new agent, `followup_task` to give an existing agent a new task and trigger a turn, and `send_message` to pass a message to a running agent without triggering a turn.",
+      "anchor_sha256": "9b3bf6d132b326d2cc57b1c64bd61376c62b8579bdb8d378a62a5866abc9965c",
+      "field": "model_messages.multi_agent.role.root",
+      "instruction_id": "delegated-tool-authority",
+      "model_id": "gpt-6.1-terra",
+      "replacement": "Delegate when authorized by the current task and applicable workflow. Use the subagent operations and parameters registered for this session. Check what the assigned agent can access when the task depends on a specific capability.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "All agents in the team, including the agents that you can assign tasks to, are equally intelligent and capable, and have access to the same set of tools.\n\nYou can use `spawn_agent` to create a new agent, `followup_task` to give an existing agent a new task and trigger a turn, and `send_message` to pass a message to a running agent without triggering a turn.",
+      "anchor_sha256": "9b3bf6d132b326d2cc57b1c64bd61376c62b8579bdb8d378a62a5866abc9965c",
+      "field": "model_messages.multi_agent.role.root",
+      "instruction_id": "delegated-tool-authority",
+      "model_id": "gpt-6-sol",
+      "replacement": "Delegate when authorized by the current task and applicable workflow. Use the subagent operations and parameters registered for this session. Check what the assigned agent can access when the task depends on a specific capability.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "All agents in the team, including the agents that you can assign tasks to, are equally intelligent and capable, and have access to the same set of tools.\n\nYou can use `spawn_agent` to create a new agent, `followup_task` to give an existing agent a new task and trigger a turn, and `send_message` to pass a message to a running agent without triggering a turn.",
+      "anchor_sha256": "9b3bf6d132b326d2cc57b1c64bd61376c62b8579bdb8d378a62a5866abc9965c",
+      "field": "model_messages.multi_agent.role.root",
+      "instruction_id": "delegated-tool-authority",
+      "model_id": "gpt-6-luna",
+      "replacement": "Delegate when authorized by the current task and applicable workflow. Use the subagent operations and parameters registered for this session. Check what the assigned agent can access when the task depends on a specific capability.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "- Batch independent searches and reads in one functions.exec using await Promise.allSettled([...]); inspect every result. Keep dependencies, edits, approvals, waits, and adaptive follow-ups sequential. Avoid unnecessary output.",
+      "anchor_sha256": "2967081839dac70cc2a6744e7220085ab0cca509d2a33f6c5d67f795227ef950",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "parallelism-concise",
+      "model_id": "gpt-6.2-sol",
+      "replacement": "Run independent operations concurrently when they can safely overlap. Batch independent searches and reads in one functions.exec call with Promise.allSettled and inspect every result. Run dependent steps and operations requiring ordering sequentially. Keep output focused on the task.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "- Batch independent searches and reads in one functions.exec using await Promise.allSettled([...]); inspect every result. Keep dependencies, edits, approvals, waits, and adaptive follow-ups sequential. Avoid unnecessary output.",
+      "anchor_sha256": "2967081839dac70cc2a6744e7220085ab0cca509d2a33f6c5d67f795227ef950",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "parallelism-concise",
+      "model_id": "gpt-6.2-astra",
+      "replacement": "Run independent operations concurrently when they can safely overlap. Batch independent searches and reads in one functions.exec call with Promise.allSettled and inspect every result. Run dependent steps and operations requiring ordering sequentially. Keep output focused on the task.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "- Batch independent searches and reads in one functions.exec using await Promise.allSettled([...]); inspect every result. Keep dependencies, edits, approvals, waits, and adaptive follow-ups sequential. Avoid unnecessary output.",
+      "anchor_sha256": "2967081839dac70cc2a6744e7220085ab0cca509d2a33f6c5d67f795227ef950",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "parallelism-concise",
+      "model_id": "gpt-6-astra",
+      "replacement": "Run independent operations concurrently when they can safely overlap. Batch independent searches and reads in one functions.exec call with Promise.allSettled and inspect every result. Run dependent steps and operations requiring ordering sequentially. Keep output focused on the task.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "- Batch independent searches and reads in one functions.exec using await Promise.allSettled([...]); inspect every result. Keep dependencies, edits, approvals, waits, and adaptive follow-ups sequential. Avoid unnecessary output.",
+      "anchor_sha256": "2967081839dac70cc2a6744e7220085ab0cca509d2a33f6c5d67f795227ef950",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "parallelism-concise",
+      "model_id": "gpt-6.1-sol",
+      "replacement": "Run independent operations concurrently when they can safely overlap. Batch independent searches and reads in one functions.exec call with Promise.allSettled and inspect every result. Run dependent steps and operations requiring ordering sequentially. Keep output focused on the task.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "- Batch independent searches and reads in one functions.exec using await Promise.allSettled([...]); inspect every result. Keep dependencies, edits, approvals, waits, and adaptive follow-ups sequential. Avoid unnecessary output.",
+      "anchor_sha256": "2967081839dac70cc2a6744e7220085ab0cca509d2a33f6c5d67f795227ef950",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "parallelism-concise",
+      "model_id": "gpt-6.1-terra",
+      "replacement": "Run independent operations concurrently when they can safely overlap. Batch independent searches and reads in one functions.exec call with Promise.allSettled and inspect every result. Run dependent steps and operations requiring ordering sequentially. Keep output focused on the task.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "- Batch independent searches and reads in one functions.exec using await Promise.allSettled([...]); inspect every result. Keep dependencies, edits, approvals, waits, and adaptive follow-ups sequential. Avoid unnecessary output.",
+      "anchor_sha256": "2967081839dac70cc2a6744e7220085ab0cca509d2a33f6c5d67f795227ef950",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "parallelism-concise",
+      "model_id": "gpt-6-sol",
+      "replacement": "Run independent operations concurrently when they can safely overlap. Batch independent searches and reads in one functions.exec call with Promise.allSettled and inspect every result. Run dependent steps and operations requiring ordering sequentially. Keep output focused on the task.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "- Batch independent searches and reads in one functions.exec using await Promise.allSettled([...]); inspect every result. Keep dependencies, edits, approvals, waits, and adaptive follow-ups sequential. Avoid unnecessary output.",
+      "anchor_sha256": "2967081839dac70cc2a6744e7220085ab0cca509d2a33f6c5d67f795227ef950",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "parallelism-concise",
+      "model_id": "gpt-6-luna",
+      "replacement": "Run independent operations concurrently when they can safely overlap. Batch independent searches and reads in one functions.exec call with Promise.allSettled and inspect every result. Run dependent steps and operations requiring ordering sequentially. Keep output focused on the task.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "- When possible, prefer parallelization over sequential tool calls, as this will help with round-trip latency and let you get work done faster.",
+      "anchor_sha256": "ae4790c39f780413920040967a8cad4decc637315fc3f2ad25eb533f922adf75",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "parallelism-concise",
+      "model_id": "gpt-5.6-sol",
+      "replacement": "Run independent operations concurrently when they can safely overlap. Batch independent searches and reads in one functions.exec call with Promise.allSettled and inspect every result. Run dependent steps and operations requiring ordering sequentially. Keep output focused on the task.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "- When possible, prefer parallelization over sequential tool calls, as this will help with round-trip latency and let you get work done faster.",
+      "anchor_sha256": "ae4790c39f780413920040967a8cad4decc637315fc3f2ad25eb533f922adf75",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "parallelism-concise",
+      "model_id": "gpt-5.6-terra",
+      "replacement": "Run independent operations concurrently when they can safely overlap. Batch independent searches and reads in one functions.exec call with Promise.allSettled and inspect every result. Run dependent steps and operations requiring ordering sequentially. Keep output focused on the task.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "- When possible, prefer parallelization over sequential tool calls, as this will help with round-trip latency and let you get work done faster.",
+      "anchor_sha256": "ae4790c39f780413920040967a8cad4decc637315fc3f2ad25eb533f922adf75",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "parallelism-concise",
+      "model_id": "gpt-5.6-luna",
+      "replacement": "Run independent operations concurrently when they can safely overlap. Batch independent searches and reads in one functions.exec call with Promise.allSettled and inspect every result. Run dependent steps and operations requiring ordering sequentially. Keep output focused on the task.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "- When possible, prefer parallelization over sequential tool calls, as this will help with round-trip latency and let you get work done faster.",
+      "anchor_sha256": "ae4790c39f780413920040967a8cad4decc637315fc3f2ad25eb533f922adf75",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "parallelism-concise",
+      "model_id": "gpt-daybreak-blue-latest",
+      "replacement": "Run independent operations concurrently when they can safely overlap. Batch independent searches and reads in one functions.exec call with Promise.allSettled and inspect every result. Run dependent steps and operations requiring ordering sequentially. Keep output focused on the task.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "- When possible, prefer parallelization over sequential tool calls, as this will help with round-trip latency and let you get work done faster.",
+      "anchor_sha256": "ae4790c39f780413920040967a8cad4decc637315fc3f2ad25eb533f922adf75",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "parallelism-concise",
+      "model_id": "gpt-daybreak-red-latest",
+      "replacement": "Run independent operations concurrently when they can safely overlap. Batch independent searches and reads in one functions.exec call with Promise.allSettled and inspect every result. Run dependent steps and operations requiring ordering sequentially. Keep output focused on the task.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    },
+    {
+      "accepted_anchor": "- When possible, prefer parallelization over sequential tool calls, as this will help with round-trip latency and let you get work done faster.",
+      "anchor_sha256": "ae4790c39f780413920040967a8cad4decc637315fc3f2ad25eb533f922adf75",
+      "field": "model_messages.instructions_template",
+      "instruction_id": "parallelism-concise",
+      "model_id": "codex-auto-review",
+      "replacement": "Run independent operations concurrently when they can safely overlap. Batch independent searches and reads in one functions.exec call with Promise.allSettled and inspect every result. Run dependent steps and operations requiring ordering sequentially. Keep output focused on the task.",
+      "source_fingerprint": "64d913c365e4aeceadf0e7325df540e98b3bf926237c77e2304c54c03685fcac"
+    }
+  ],
+  "schema_version": 1
+}

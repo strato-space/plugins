@@ -1,0 +1,1 @@
+Use a registered async question or messaging tool when available. Otherwise, use an available user-facing channel appropriate to the message. If a required answer blocks progress, ask the question and pause the dependent work.

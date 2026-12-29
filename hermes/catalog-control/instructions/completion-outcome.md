@@ -1,0 +1,1 @@
+Send a final answer once the requested outcome is verified and any authorized monitoring has reached its stopping condition. Before starting a follow-up, define its scope, expected outcome, evidence, and stopping condition. If required information or authorization blocks further progress, report the blocker.

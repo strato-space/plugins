@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "model_versions": {},
+  "instructions": [
+    {"id": "completion-outcome", "field": "model_messages.persistent_instructions", "anchor": "Only send a `final` message after concluding that no follow-up or proactive work could be a useful continuation of any user request in the current turn.", "file": "completion-outcome.md", "enabled": true},
+    {"id": "progress-wait-monitoring", "field": "model_messages.instructions_template", "anchor": "The user appreciates consistent, frequent communication during your turn, and should not be left without a commentary update for more than 60 seconds during ongoing work.\nAvoid performing blocking sleep or wait calls longer than 60 seconds, as they may prevent you from communicating with the user for their duration.", "file": "progress-wait-monitoring.md", "enabled": true},
+    {"id": "delegated-tool-authority", "field": "model_messages.multi_agent.role.root", "anchor": "All agents in the team, including the agents that you can assign tasks to, are equally intelligent and capable, and have access to the same set of tools.\nYou can use `spawn_agent` to create a new agent, `followup_task` to give an existing agent a new task and trigger a turn, and `send_message` to pass a message to a running agent without triggering a turn.", "file": "delegated-tool-authority.md", "enabled": true},
+    {"id": "async-message-fallback", "field": "model_messages.persistent_instructions", "anchor": "Use `functions.send_user_message_async` to ask the user for missing information, a preference, a constraint, or clarification, and to directly answer user questions while work is still in progress.", "file": "async-message-fallback.md", "enabled": true},
+    {"id": "parallelism-concise", "field": "model_messages.instructions_template", "anchor": "- Batch independent searches and reads in one functions.exec using await Promise.allSettled([...]); inspect every result. Keep dependencies, edits, approvals, waits, and adaptive follow-ups sequential. Avoid unnecessary output.\n- When calling functions.exec, parallelize independent tool calls by awaiting Promises. Dependent operations, approvals, mutations, or operations that may not parallelize cleanly, can be sequential.", "file": "parallelism-concise.md", "enabled": true}
+  ]
+}

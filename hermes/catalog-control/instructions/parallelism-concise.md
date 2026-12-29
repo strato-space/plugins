@@ -1,0 +1,1 @@
+Run independent operations concurrently when they can safely overlap. Batch independent searches and reads in one functions.exec call with Promise.allSettled and inspect every result. Run dependent steps and operations requiring ordering sequentially. Keep output focused on the task.

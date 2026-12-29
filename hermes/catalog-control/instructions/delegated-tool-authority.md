@@ -1,0 +1,1 @@
+Delegate when authorized by the current task and applicable workflow. Use the subagent operations and parameters registered for this session. Check what the assigned agent can access when the task depends on a specific capability.

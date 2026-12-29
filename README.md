@@ -1,6 +1,6 @@
 # strato-space/plugins
 
-Single plugin marketplace aggregating Valeriy's plugin and skill repositories for **ZCode**, **Claude Code**, **Codex CLI** and **GJC**. Add this ONE marketplace instead of adding each repository separately.
+Single plugin marketplace aggregating Valeriy's plugin and skill repositories for **ZCode**, **Claude Code**, **Codex CLI** and **GJC**. Hermes Agent installs the portable package directly from its GitHub repository.
 
 ## Plugins
 
@@ -12,7 +12,7 @@ Single plugin marketplace aggregating Valeriy's plugin and skill repositories fo
 | `logika` | [iqdoctor/logika](https://github.com/iqdoctor/logika) | Classical formal logic (Chelpanov): review and argument-fixing modes |
 | `oraculo-manual` | [iqdoctor/oraculo-manual](https://github.com/iqdoctor/oraculo-manual) | Gracián, *Art of Worldly Wisdom* (1647): 300 maxims by number, title or theme |
 | `codex-session-scout` | [strato-space/codex-session-scout](https://github.com/strato-space/codex-session-scout) | Codex session history inspection, recovery and handoff skills |
-| `catalog-control` | [iqdoctor/codex-model-catalog-manager](https://github.com/iqdoctor/codex-model-catalog-manager) | Inspect and build Codex model catalogs; manage per-model V1/V2 metadata and review instruction sources (Codex CLI, Claude Code, ZCode, GJC) |
+| `catalog-control` | [iqdoctor/codex-model-catalog-manager](https://github.com/iqdoctor/codex-model-catalog-manager) | Inspect and build Codex model catalogs; manage per-model V1/V2 metadata and review instruction sources (Codex CLI, Claude Code, ZCode, GJC, Hermes Agent) |
 
 All skills load namespaced as `<plugin>:<skill>` — no cross-plugin name collisions.
 
@@ -23,6 +23,15 @@ All skills load namespaced as `<plugin>:<skill>` — no cross-plugin name collis
 **Claude Code**: `/plugin marketplace add strato-space/plugins` (reads `.claude-plugin/marketplace.json`), then `/plugin install <name>`.
 
 **Codex CLI**: `codex plugin marketplace add strato-space/plugins` (manifest at `.agents/plugins/marketplace.json`).
+
+**Hermes Agent**: install the Portable Agent Plugins v1 package directly from its repository, then enable it:
+
+```sh
+hermes plugins install strato-space/plugins/hermes/catalog-control --no-enable
+hermes plugins enable catalog-control
+```
+
+Hermes installs the isolated package subdirectory. Its reviewed discovery catalog is maintained separately in the Hermes Agent repository.
 
 **GJC**: GJC reads `.claude-plugin/marketplace.json`. Register the catalog and
 install the plugins you want:
@@ -56,7 +65,7 @@ of a marketplace skill.
 
 ## Notes
 
-- Plugin manifests live in each referenced repository (`.zcode-plugin/`, `.claude-plugin/`, `.codex-plugin/`); this repo only aggregates them by Git source. GJC uses the Claude marketplace format for these plugins. Its native GJC bundles have a separate format.
+- Plugin manifests live in each referenced repository (`.zcode-plugin/`, `.claude-plugin/`, `.codex-plugin/`); this repo only aggregates them by Git source. ZCode checks `.zcode-plugin/plugin.json` first, then falls back to `.claude-plugin/plugin.json`. По-русски: «ZCode сначала ищет `.zcode-plugin/plugin.json`, а если его нет — использует Claude-совместимый `.claude-plugin/plugin.json`». GJC uses the Claude marketplace format for these plugins. Its native GJC bundles have a separate format.
 - **Source formats differ per host**: Codex (verified on 0.181.0-alpha.22) and Claude Code resolve only explicit `{"source": "url", "url": "https://github.com/<owner>/<repo>.git"}` entries — Codex silently skips `github`-shorthand sources, and Claude clones `github` sources over SSH (fails without SSH keys). The root `marketplace.json` keeps `github` shorthand for ZCode, which handles it fine.
 - `iqdoctor/rpa-skills` is **its own** skills marketplace (Claude/Codex formats) and is deliberately not nested here — add it separately if needed. Note: it bundles a Logika skill, which would duplicate the `logika` plugin listed here; as of 2026-12-26 it is intentionally left unregistered.
 - `logika` points at [iqdoctor/logika](https://github.com/iqdoctor/logika), a fork of [EvilFreelancer/logika](https://github.com/EvilFreelancer/logika) — intentional while the PR to upstream is unmerged; switch the entry to upstream only after the PR lands.

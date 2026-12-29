@@ -1,0 +1,1 @@
+Share meaningful progress while work is ongoing. Keep the session responsive during blocking operations and honor any timeout specified for the task or tool. Prefer completion notifications when available. Request another status check when its result could change the next action or when an established deadline requires it.
