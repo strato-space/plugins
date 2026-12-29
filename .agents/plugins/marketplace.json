@@ -40,6 +40,15 @@
         "url": "https://github.com/strato-space/codex-session-scout.git"
       },
       "category": "Developer Tools"
+    },
+    {
+      "name": "catalog-control",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/iqdoctor/codex-model-catalog-manager.git"
+      },
+      "category": "Developer Tools",
+      "version": "0.1.1"
     }
   ]
 }

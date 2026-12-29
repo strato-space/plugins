@@ -60,6 +60,17 @@
       "description": "Codex session history inspection, live activity, recovery and session handoff skills.",
       "displayName": "codex-session-scout",
       "category": "developer-tools"
+    },
+    {
+      "name": "catalog-control",
+      "source": {
+        "source": "github",
+        "repo": "iqdoctor/codex-model-catalog-manager"
+      },
+      "version": "0.1.1",
+      "description": "Inspect and deterministically build Codex model catalogs from versioned settings and instructions.",
+      "displayName": "Codex Model Catalog Manager",
+      "category": "developer-tools"
     }
   ]
 }

@@ -12,6 +12,7 @@ Single plugin marketplace aggregating Valeriy's plugin and skill repositories fo
 | `logika` | [iqdoctor/logika](https://github.com/iqdoctor/logika) | Classical formal logic (Chelpanov): review and argument-fixing modes |
 | `oraculo-manual` | [iqdoctor/oraculo-manual](https://github.com/iqdoctor/oraculo-manual) | Gracián, *Art of Worldly Wisdom* (1647): 300 maxims by number, title or theme |
 | `codex-session-scout` | [strato-space/codex-session-scout](https://github.com/strato-space/codex-session-scout) | Codex session history inspection, recovery and handoff skills |
+| `catalog-control` | [iqdoctor/codex-model-catalog-manager](https://github.com/iqdoctor/codex-model-catalog-manager) | Inspect and build Codex model catalogs; manage per-model V1/V2 metadata and review instruction sources (Codex CLI, Claude Code, ZCode, GJC) |
 
 All skills load namespaced as `<plugin>:<skill>` — no cross-plugin name collisions.
 
